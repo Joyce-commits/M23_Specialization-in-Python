@@ -1,0 +1,3 @@
+This is a sample text written to sample2.txt file.This is an appended text to sample2.txt file.
+
+ This is an appended text to sample2.txt file.
